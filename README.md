@@ -1,8 +1,8 @@
-# Lab M2.08 - Architecture Documentation and Diagrams
+# Lab M2.08 - Architecture Documentation and Diagrams 
 
 **Repository:** [https://github.com/cloud-engineering-bootcamp/ce-lab-architecture-documentation](https://github.com/cloud-engineering-bootcamp/ce-lab-architecture-documentation)
 
-**Activity Type:** Individual  
+**Activity Type:** Individual
 **Estimated Time:** 30-45 minutes
 
 ## Learning Objectives
@@ -16,6 +16,7 @@
 ## Your Task
 
 Document your Week 2 deployment comprehensively:
+
 1. Create architecture diagram
 2. Document all components
 3. List security configurations
@@ -29,6 +30,7 @@ Document your Week 2 deployment comprehensively:
 ### 1. Architecture Diagram
 
 Create diagram showing:
+
 - All EC2 instances
 - Security groups
 - Network flows
@@ -36,6 +38,7 @@ Create diagram showing:
 - Load balancers (if used)
 
 **Tools:**
+
 - draw.io (diagrams.net)
 - Lucidchart
 - CloudCraft
@@ -43,11 +46,11 @@ Create diagram showing:
 
 ### 2. Component Inventory
 
-| Component | Type | Size | Purpose | Monthly Cost |
-|-----------|------|------|---------|--------------|
-| Web Server | EC2 | t3.small | Serve HTTP | $15 |
-| Application | EC2 | t3.medium | Run Node.js | $30 |
-| Security Groups | 4 SGs | N/A | Network security | Free |
+| Component       | Type  | Size      | Purpose          | Monthly Cost |
+| --------------- | ----- | --------- | ---------------- | ------------ |
+| Web Server      | EC2   | t3.small  | Serve HTTP       | $15          |
+| Application     | EC2   | t3.medium | Run Node.js      | $30          |
+| Security Groups | 4 SGs | N/A       | Network security | Free         |
 
 ### 3. Security Matrix
 
@@ -66,6 +69,7 @@ Current costs + optimization opportunities.
 **Submission Type:** GitHub Repository
 
 Create a **public** GitHub repository named `ce-lab-architecture-docs` containing:
+
 - `README.md` - Overview
 - `ARCHITECTURE.md` - Detailed architecture
 - `architecture-diagram.png` - Visual diagram
@@ -74,6 +78,7 @@ Create a **public** GitHub repository named `ce-lab-architecture-docs` containin
 - `IMPROVEMENTS.md` - Proposed improvements
 
 ## Grading: 100 points
+
 - Diagram quality: 25pts
 - Documentation completeness: 25pts
 - Cost analysis: 20pts
